@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/StokvelVault.Api/StokvelVault.Api.csproj" />
+    <Project Path="src/StokvelVault.Application/StokvelVault.Application.csproj" />
+    <Project Path="src/StokvelVault.Domain/StokvelVault.Domain.csproj" />
+    <Project Path="src/StokvelVault.Functions/StokvelVault.Functions.csproj" Id="3bff6412-98c8-434c-8749-93a25ae1bffc" />
+    <Project Path="src/StokvelVault.Infrastructure/StokvelVault.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/StokvelVault.IntegrationTests/StokvelVault.IntegrationTests.csproj" />
+    <Project Path="tests/StokvelVault.UnitTests/StokvelVault.UnitTests.csproj" />
+  </Folder>
+</Solution>
