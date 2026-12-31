@@ -19,7 +19,7 @@ FROM microsoft.com AS final
 WORKDIR /app
 COPY --from=build /app/publish .
 
-# Render injects the PORT environment variable (defaults to 8080)
+# Render listens on port 8080 by default
 ENV ASPNETCORE_URLS=http://+:8080
 EXPOSE 8080
 
